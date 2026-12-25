@@ -31,7 +31,7 @@ sources = ["src/windows/*.cpp"]
 
 [dependencies]
 mcpplibs.os = "0.4.23"
-mlibs.utils = { git = "https://github.com/meng-engine/mlibs", rev = "79b79ecb01088c548707099871c629c35142f268" }
+mlibs.utils = { git = "https://github.com/meng-engine/mlibs", rev = "af0b684dbcb24061cc04e163ede149a7930e8cdf" }
 
 [dev-dependencies]
 # Tests are mtest's (D-147).
